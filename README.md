@@ -1,6 +1,6 @@
 # Direct and adjoint approach: application to steady-state groundwater flow in unconfined aquifer
 
-This repository presents an illustrative example for computing gradient and Hessian coefficients using both direct and adjoint approaches based on results presented in the paper entitled: Direct and adjoint computation of first- and second-order sensitivities for general discrete numerical models, by M. Hayek.
+This repository presents an illustrative example for computing gradient and Hessian coefficients using both direct and adjoint approaches based on results presented in the paper entitled: A Unified Framework for First- and Second-Order Sensitivity Analysis in Nonlinear Discretized Models: Direct and Adjoint Approaches, by M. Hayek.
 
 ## Contents
 - `direct_vs_adjoint.ipynb`: Compares the gradient and Hessian matrix coefficients using both the direct and adjoint approaches.
